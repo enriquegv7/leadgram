@@ -1,0 +1,22 @@
+# Claude
+CLAUDE.md
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Output files
+followers_*.csv
+followers_*.xlsx
+
+# OS
+.DS_Store
+Thumbs.db
